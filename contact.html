@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Modern Design</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">APP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <div class="contact-card">
+            <div class="md:flex contact-layout">
+                <!-- Contact Info Section -->
+                <div class="gradient-bg md:w-2/5 relative overflow-hidden">
+                    <!-- Morphing shapes will be added by JS -->
+                    <div class="contact-info">
+                        <div>
+                            <h2 class="fade-in">Let's Connect</h2>
+                            <div class="space-y-6">
+                                <div class="info-item fade-in-left">
+                                    <div class="info-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <span class="info-text">123 Innovation Hub, Digital Valley, Tech City</span>
+                                </div>
+                                <div class="info-item fade-in-left" style="animation-delay: 0.1s;">
+                                    <div class="info-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <span class="info-text">+1 (234) 567-8900</span>
+                                </div>
+                                <div class="info-item fade-in-left" style="animation-delay: 0.2s;">
+                                    <div class="info-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <span class="info-text">hello@digitalcompany.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-section fade-in-up">
+                            <h3>Connect With Us</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Section -->
+                <div class="form-section md:w-3/5">
+                    <h2 class="fade-in">Send us a message</h2>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6 form-grid">
+                            <div class="form-group fade-in-up" style="animation-delay: 0.1s;">
+                                <div class="floating-label input-group">
+                                    <input type="text" id="first-name" class="form-input" placeholder=" " required>
+                                    <label for="first-name" class="form-label">First Name</label>
+                                    <div class="input-icon">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group fade-in-up" style="animation-delay: 0.2s;">
+                                <div class="floating-label input-group">
+                                    <input type="text" id="last-name" class="form-input" placeholder=" " required>
+                                    <label for="last-name" class="form-label">Last Name</label>
+                                    <div class="input-icon">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group fade-in-up" style="animation-delay: 0.3s;">
+                            <div class="floating-label input-group">
+                                <input type="email" id="email" class="form-input" placeholder=" " required>
+                                <label for="email" class="form-label">Email Address</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group fade-in-up" style="animation-delay: 0.4s;">
+                            <div class="floating-label input-group">
+                                <input type="text" id="subject" class="form-input" placeholder=" " required>
+                                <label for="subject" class="form-label">Subject</label>
+                                <div class="input-icon">
+                                    <i class="fas fa-heading"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group fade-in-up" style="animation-delay: 0.5s;">
+                            <div class="input-group">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea id="message" rows="5" class="form-input" required></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn fade-in-up" style="animation-delay: 0.6s;">
+                            <span class="btn-text">Send Message</span>
+                            <div class="loading-dots">
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                        </button>
+                    </form>
+                    
+                    <!-- Success Message -->
+                    <div class="success-message">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="success-title">Message Sent Successfully!</h3>
+                        <p class="success-text">We'll get back to you as soon as possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 APP. MY Contact Portofolio.</p>
+
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="contact.js"></script>
+</body>
+</html>

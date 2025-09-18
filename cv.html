@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae | Professional Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-inner"></div>
+            <div class="loader-text">Loading Portfolio</div>
+        </div>
+    </div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-container">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-text">Portfolio</div>
+                <div class="logo-separator"></div>
+                <div class="logo-subtitle">Curriculum Vitae</div>
+            </div>
+            
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="cv.html" class="nav-link active">CV</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-particles"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Professional <span class="accent">Curriculum Vitae</span></h1>
+            <p class="hero-subtitle">A showcase of expertise, achievements, and professional journey</p>
+            
+            <div class="hero-decoration">
+                <div class="line"></div>
+                <div class="diamond"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    
+    <!-- Main Content -->
+    <main class="cv-container">
+        <!-- Professional Achievements Section -->
+        <section id="achievements" class="cv-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h2 class="section-title">Professional Achievements</h2>
+                <div class="section-decoration">
+                    <div class="line"></div>
+                    <div class="dot"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="achievement-title">Industry Recognition</h3>
+                    <p class="achievement-description">Received the prestigious Tech Innovator Award for groundbreaking contributions to cloud architecture solutions that revolutionized data processing efficiency by 200%.</p>
+                    <div class="achievement-glow"></div>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="achievement-title">Performance Excellence</h3>
+                    <p class="achievement-description">Led a team that delivered a mission-critical project 30% ahead of schedule and 15% under budget, resulting in $2.5M in cost savings and accelerated market entry.</p>
+                    <div class="achievement-glow"></div>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="achievement-title">Innovation Leadership</h3>
+                    <p class="achievement-description">Pioneered an AI-driven analytics platform that increased client conversion rates by 45% and became the company's flagship product, generating $4.2M in first-year revenue.</p>
+                    <div class="achievement-glow"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Technical Expertise Section -->
+        <section id="skills" class="cv-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="section-decoration">
+                    <div class="line"></div>
+                    <div class="dot"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="JavaScript">
+                            <div class="skill-icon">
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <h4 class="skill-name">JavaScript</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="Python">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4 class="skill-name">Python</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="React">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <h4 class="skill-name">React</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="Node.js">
+                            <div class="skill-icon">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <h4 class="skill-name">Node.js</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">Cloud & Infrastructure</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="AWS">
+                            <div class="skill-icon">
+                                <i class="fab fa-aws"></i>
+                            </div>
+                            <h4 class="skill-name">AWS</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="Docker">
+                            <div class="skill-icon">
+                                <i class="fab fa-docker"></i>
+                            </div>
+                            <h4 class="skill-name">Docker</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="ML">
+                            <div class="skill-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4 class="skill-name">Machine Learning</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                        
+                        <div class="skill-item" data-skill="DevOps">
+                            <div class="skill-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h4 class="skill-name">DevOps</h4>
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education Section -->
+        <section id="education" class="cv-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h2 class="section-title">Educational Background</h2>
+                <div class="section-decoration">
+                    <div class="line"></div>
+                    <div class="dot"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2018 - 2020</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Master of Computer Science</h3>
+                        <h4 class="timeline-subtitle">Stanford University</h4>
+                        <p class="timeline-description">Specialized in Artificial Intelligence and Machine Learning with a focus on neural networks and deep learning architectures. Graduated with honors and received the Outstanding Research Award.</p>
+                        <div class="timeline-badge">GPA: 3.95/4.0</div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2014 - 2018</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Bachelor of Science in Computer Engineering</h3>
+                        <h4 class="timeline-subtitle">Massachusetts Institute of Technology</h4>
+                        <p class="timeline-description">Completed a rigorous program combining computer science and electrical engineering principles. Participated in the Undergraduate Research Opportunities Program, developing innovative solutions for real-world problems.</p>
+                        <div class="timeline-badge">GPA: 3.8/4.0</div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Advanced Certification in Cloud Architecture</h3>
+                        <h4 class="timeline-subtitle">AWS Professional Training</h4>
+                        <p class="timeline-description">Completed comprehensive training in designing and implementing scalable, high-performing, and secure applications on AWS infrastructure. Mastered serverless architecture patterns and microservices design.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">AWS Certified Solutions Architect</span>
+                            <span class="timeline-tag">AWS DevOps Professional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Professional Experience Section -->
+        <section id="experience" class="cv-section">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="section-decoration">
+                    <div class="line"></div>
+                    <div class="dot"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - Present</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Senior Software Architect</h3>
+                        <h4 class="timeline-subtitle">TechInnovate Solutions</h4>
+                        <p class="timeline-description">Lead a team of 15 engineers in designing and implementing cloud-native applications for Fortune 500 clients. Architect scalable, resilient systems using microservices architecture and serverless computing paradigms.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">System Architecture</span>
+                            <span class="timeline-tag">Team Leadership</span>
+                            <span class="timeline-tag">Cloud Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2018 - 2021</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Full Stack Developer</h3>
+                        <h4 class="timeline-subtitle">GlobalTech Innovations</h4>
+                        <p class="timeline-description">Developed and maintained enterprise-level web applications using React, Node.js, and AWS. Implemented CI/CD pipelines that reduced deployment time by 70% and improved code quality through automated testing.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">Frontend Development</span>
+                            <span class="timeline-tag">Backend Systems</span>
+                            <span class="timeline-tag">DevOps</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2016 - 2018</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Software Engineering Intern</h3>
+                        <h4 class="timeline-subtitle">InnovateTech Startups</h4>
+                        <p class="timeline-description">Collaborated with senior developers to build and optimize web applications. Contributed to open-source projects and developed a machine learning algorithm that improved data processing efficiency by 35%.</p>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">Algorithm Design</span>
+                            <span class="timeline-tag">Data Analysis</span>
+                            <span class="timeline-tag">Web Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-overlay"></div>
+        
+        <div class="contact-content">
+            <h2 class="contact-title">Let's Connect</h2>
+            <p class="contact-subtitle">Ready to discuss opportunities and collaborations</p>
+            
+            <div class="contact-methods">
+                <a href="mailto:contact@example.com" class="contact-method">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@example.com</span>
+                </a>
+                
+                <a href="tel:+1234567890" class="contact-method">
+                    <i class="fas fa-phone"></i>
+                    <span>+1 (234) 567-890</span>
+                </a>
+                
+                <a href="https://linkedin.com/in/example" target="_blank" class="contact-method">
+                    <i class="fab fa-linkedin"></i>
+                    <span>linkedin.com/in/example</span>
+                </a>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="#" class="cta-button primary">
+                    <i class="fas fa-download"></i>
+                    Download CV
+                </a>
+                
+                <a href="#" class="cta-button secondary">
+                    <i class="fas fa-paper-plane"></i>
+                    Send Message
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-text">Portfolio</div>
+            </div>
+            
+            <div class="footer-copyright">
+                &copy; 2023 All Rights Reserved
+            </div>
+            
+            <div class="footer-social">
+                <a href="#" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                
+                <a href="#" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Custom JavaScript -->
+    <script src="cv.js"></script>
+</body>
+</html>
